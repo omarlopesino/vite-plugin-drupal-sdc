@@ -1,5 +1,5 @@
 {
-  "name": "@omarlopesino/vite-plugin-drupal-sdc",
+  "name": "@moper/vite-plugin-drupal-sdc",
   "version": "0.1.0",
   "type": "module",
   "description": "Vite plugin that compiles Drupal SDC (Single Directory Components) through the full Vite/Rollup build pipeline.",
