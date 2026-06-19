@@ -1,4 +1,4 @@
-*@NOTE: * This plugin repository is still a work in progress, it may be moved to another group, or completely renamed.
+**@NOTE:** This plugin repository is still a work in progress, it may be moved to another group, or completely renamed.
 
 # vite-plugin-drupal-sdc
 
